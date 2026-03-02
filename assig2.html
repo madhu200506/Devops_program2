@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Travel Reservation Form</title>
+</head>
+<body>
+
+    <h1>Travel reservation form</h1>
+    <p>* denotes mandatory</p>
+
+    <form action="/submit-form" method="post">
+        <label for="full_name">Full name*:</label><br>
+        <input type="text" id="full_name" name="full_name" placeholder="FirstName LastName" required><br><br>
+
+        <label for="email">Email address*:</label><br>
+        <input type="email" id="email" name="email" placeholder="EMAIL_ADDRESS" required><br><br>
+
+        <label for="package">Select Tour Package*:</label><br>
+        <select id="package" name="package" required>
+            <option value="goa">Goa</option>
+            <option value="mumbai">Mumbai</option>
+            <option value="delhi">Delhi</option>
+        </select><br><br>
+
+        <label for="arrival_date">Arrival date*:</label><br>
+        <input type="date" id="arrival_date" name="arrival_date" required><br>
+        <small>m/d/y</small><br><br>
+
+        <label for="persons">Number of persons*:</label><br>
+        <input type="number" id="persons" name="persons" placeholder="UNKNOWN_TYPE" required><br><br>
+
+        <p>What would you want to avail?*</p>
+        <input type="checkbox" id="boarding" name="avail" value="boarding">
+        <label for="boarding">Boarding</label><br>
+        <input type="checkbox" id="fooding" name="avail" value="fooding">
+        <label for="fooding">Fooding</label><br>
+        <input type="checkbox" id="sight_seeing" name="avail" value="sight_seeing">
+        <label for="sight_seeing">Sight seeing</label><br><br>
+
+        <label for="coupon_code">Discout Coupon code:</label><br>
+        <input type="text" id="coupon_code" name="coupon_code" placeholder="UNKNOWN_TYPE"><br><br>
+
+        <p>Terms and conditions*</p>
+        <input type="radio" id="agree" name="terms" value="agree" required>
+        <label for="agree">I agree</label>
+        <input type="radio" id="disagree" name="terms" value="disagree">
+        <label for="disagree">I disagree</label><br><br>
+
+        <button type="submit">Complete reservation</button>
+    </form>
+
+</body>
+</html>

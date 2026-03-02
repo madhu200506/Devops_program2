@@ -1,0 +1,28 @@
+body {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.speech-bubble {
+    position: relative;
+    width: 200px;
+    height: 100px;
+    background-color: #5bc0de;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.speech-bubble::before {
+    content: '';
+    position: absolute;
+    left: -20px; /* Position the triangle to the left of the bubble */
+    top: 50%; /* Vertically center the triangle */
+    transform: translateY(-50%); /* Adjust for perfect vertical centering */
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    border-right: 20px solid #5bc0de; /* This creates the left-pointing triangle */
+}

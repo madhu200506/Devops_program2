@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.nav-container {
+    background-color: darkgreen;
+    color: white;
+}
+
+.nav-menu {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.nav-menu > li {
+    position: relative;
+    padding: 15px 25px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: white;
+    display: block;
+}
+
+/* Style for the dropdown menu */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: darkgreen;
+    min-width: 150px;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu li {
+    padding: 15px 25px;
+}
+
+/* Optional: Highlight the active/hovered link */
+.dropdown > a {
+    color: orange;
+}

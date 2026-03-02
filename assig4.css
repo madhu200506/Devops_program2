@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #007bff;
+    font-weight: normal;
+}
+
+table {
+    border-collapse: collapse; /* This removes the space between table cells */
+    width: 50%; /* Adjust as needed */
+    border: 1px solid #ccc;
+}
+
+thead {
+    background-color: darkgreen;
+    color: white;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #ccc;
+}
+
+/* Zebra Striping */
+tbody tr:nth-child(odd) {
+    background-color: lightgreen;
+}
